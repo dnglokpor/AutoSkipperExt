@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name": "Viki Auto Skipper",
+    "version": "1.0",
+    "description": "Automatically triggers skip buttons for video streams on Viki.",
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.viki.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle",
+            "all_frames": true
+        }
+    ]
+}
